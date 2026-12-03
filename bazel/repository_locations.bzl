@@ -67,8 +67,8 @@ REPOSITORY_LOCATIONS_SPEC = dict(
         urls = ["https://github.com/google/boringssl/archive/{version}.tar.gz"],
     ),
     aws_lc = dict(
-        version = "AWS-LC-FIPS-3.1.0",
-        sha256 = "fe408fa438850786396faf79eba9ea4116c3802e60f3a95865f0dd2adb64c9f1",
+        version = "AWS-LC-FIPS-3.6.0",
+        sha256 = "39f67aa0f8bb0fd60e700ddd60307e7d3b1631469e99bc2e48615d35a0b01dca",
         strip_prefix = "aws-lc-{version}",
         urls = ["https://github.com/aws/aws-lc/archive/refs/tags/{version}.zip"],
     ),
